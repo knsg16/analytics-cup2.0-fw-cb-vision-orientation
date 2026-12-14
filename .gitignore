@@ -1,0 +1,21 @@
+# SkillCorner data must not be committed (competition rule)
+opendata
+bodypose
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Outputs / caches / job logs
+.cache/
+outputs/
+logs/
+
+# Figure panels (joined into docs/figures/fig1_*.gif and fig2_*.png by scripts/make_readme_figures.py)
+docs/figures/compare_*.gif
+docs/figures/fw_view_two_axis*.png
+docs/figures/cb_two_axis_sized*.png

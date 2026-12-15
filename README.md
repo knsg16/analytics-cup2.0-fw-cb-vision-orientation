@@ -17,7 +17,7 @@ Existing data rates a run in behind the last line by its result. It cannot say w
 **Two verdicts at the start of the run.**
 
 - *Back taken.* The forward is outside the CB's field of view, 60° to each side of his head direction.
-- *Unable to follow.* The CB's hips and the forward's running direction differ by more than 90°.
+- *Hips misaligned.* The CB's hips and the forward's running direction differ by more than 90°.
 
 **How the CB stopped it.** He took the pass meant for the forward, or won the ball after the forward received it.
 
@@ -37,7 +37,7 @@ Existing data rates a run in behind the last line by its result. It cannot say w
 
 **Validation on the held-out half.** Estimated verdicts agreed with measured ones in 34 of 37 runs for the view and 33 of 35 for the hips. Over 6,243 frames the estimated view matched the measured one in 91%, against 86% for the baseline. In the 138 frames where the CB really looked at the forward, the estimate said so in 85% and the baseline in 48%. Across 13 forwards, the share of eligible frames out of view ranked as with measured pose (Spearman 0.96, baseline 0.86). Retraining moves these counts by one or two.
 
-**Forwards.** The 17 centre-forwards made 643 runs in behind. SkillCorner records 150. In 332 the forward got on the CB's back. In 64 the CB was unable to follow. Fig. 1 shows examples.
+**Forwards.** The 17 centre-forwards made 643 runs in behind. SkillCorner records 150. In 64 the CB's hips were misaligned. Fig. 1 shows examples.
 
 <figure>
   <img alt="Fig. 1" src="docs/figures/fig1_run_in_behind_en.gif" />
@@ -55,7 +55,7 @@ Fig. 2a gives four types.
 
 Fig. 2b adds interceptions.
 
-- *Back not taken, many interceptions.* K. Boli, A. Šušnjar, B. Hamill. The first two never had their back taken while unable to follow.
+- *Back not taken, many interceptions.* K. Boli, A. Šušnjar, B. Hamill. The first two never had their back taken with hips misaligned.
 - *Many interceptions, but back taken.* H. Bility, D. Leonard, P. Kikianis.
 - *Back not taken, few interceptions.* D. Hall, I. Hughes, S. Souprayen.
 - *Back taken, few interceptions.* B. Kaltak, N. Pijnaker, A. Lebib.

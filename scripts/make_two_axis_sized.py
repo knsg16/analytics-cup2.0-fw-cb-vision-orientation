@@ -51,7 +51,7 @@ EN = {
     "背後をとる回数は多いが\nCBの視野からは外れない": "Many runs in behind,\nbut stays in the CB's view",
     "背後をとる回数は多く\nCBの視野からも外れる": "Many runs in behind,\nand out of the CB's view",
     "背後をとる回数は少ないが\nCBの視野からは外れる": "Few runs in behind,\nbut out of the CB's view",
-    "追えない体勢で背後を取られた回数（90分あたり、右ほど少ない）": "Back taken while unable to follow (per 90 min, fewer to the right)",
+    "追えない体勢で背後を取られた回数（90分あたり、右ほど少ない）": "Back taken with hips misaligned (per 90 min, fewer to the right)",
     "インターセプトの回数（90分あたり）": "Interceptions (per 90 min)",
     "背後を取られ\nインターセプトも少ない": "Back taken,\nfew interceptions",
     "インターセプトは多いが\n背後を取られる": "Many interceptions,\nbut back taken",

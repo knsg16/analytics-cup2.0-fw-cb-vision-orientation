@@ -35,7 +35,7 @@ Existing data rates a run in behind the last line by its result. It cannot say w
 
 #### Results
 
-**Validation on the held-out half.** Estimated verdicts agreed with measured ones in 34 of 37 runs for the view and 33 of 35 for the hips. Over 6,243 frames the estimated view matched the measured one in 91%, against 86% for the baseline. In the 138 frames where the CB really looked at the forward, the estimate said so in 85% and the baseline in 48%. Across 13 forwards, the share of runs out of view ranked as with measured pose (Spearman 0.96, baseline 0.86). Retraining moves these counts by one or two.
+**Validation on the held-out half.** Estimated verdicts agreed with measured ones in 34 of 37 runs for the view and 33 of 35 for the hips. Over 6,243 frames the estimated view matched the measured one in 91%, against 86% for the baseline. In the 138 frames where the CB really looked at the forward, the estimate said so in 85% and the baseline in 48%. Across 13 forwards, the share of eligible frames out of view ranked as with measured pose (Spearman 0.96, baseline 0.86). Retraining moves these counts by one or two.
 
 **Forwards.** The 17 centre-forwards made 643 runs in behind. SkillCorner records 150. In 332 the forward got on the CB's back. In 64 the CB was unable to follow. Fig. 1 shows examples.
 

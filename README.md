@@ -47,8 +47,8 @@ Existing data rates a run in behind the last line by its result. It cannot say w
 Fig. 2a gives four types.
 
 - *Many recorded runs, out of view.* K. Barbarouses, N. Botić, M. Caputo.
-- *Few recorded runs, but out of view.* B. Fornaroli (58%), K. Rahmani (65%). Event counts miss them.
-- *Many runs, but in view.* N. Vergos, M. Mata, H. Ishige.
+- *Few recorded runs, but out of view.* B. Fornaroli (62%), K. Rahmani (75%). Event counts miss them.
+- *Many runs, but in view.* N. Vergos, A. Kuen, H. Ishige.
 - *Few runs, in view.* G. May, J. Brimmer, Z. Machach.
 
 **Centre-backs.** The 29 CBs faced 1,244 runs. Of the dangerous ones, 134 started on the CB's back and 87 in his view. The CB stopped 17 and 10 of these. With the forward in view, 9 of the 10 stops were duels. With his back taken, he stopped the run alongside (6), by speed (4), in a duel (4) or by position (3).

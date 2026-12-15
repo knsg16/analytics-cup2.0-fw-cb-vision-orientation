@@ -5,7 +5,8 @@
     python scripts/make_two_axis_sized.py --lang en  # English labels -> the same names with _en
 
 Centre-forwards
-    x: share of his runs in behind that started outside the centre-back's 120 deg view
+    x: share of his runs in behind that started outside the centre-back's 120 deg view, among the runs whose nearest
+       centre-back was within 10 m and had a known head direction (the opposing CB of README.md)
     y: runs in behind recorded by SkillCorner (off_ball_run, subtype behind) per 10 minutes of attack
     size: minutes played in those matches, colour: coming short runs per 10 minutes of attack
 Centre-backs
@@ -91,7 +92,13 @@ def fw_table() -> pd.DataFrame:
         for fw in g.fw_id:
             minutes[fw] = minutes.get(fw, 0.0) + (per.get(fw) or 0.0)
     t["minutes"] = t.fw_id.map(minutes)
-    t["out_of_view_share"] = t.out_of_view / t.runs * 100
+    # the share counts only runs with an opposing CB (nearest, within 10 m) whose head direction is known: a run with
+    # no CB that close, or with no direction, says nothing about his view and stays out of the numerator and denominator
+    r = pd.read_parquet(OUT / "runs.parquet", columns=["fw_id", "near", "out_view"])
+    r = r[r.near & r.out_view.notna()].groupby("fw_id").out_view
+    t["runs_near_known"] = t.fw_id.map(r.size()).fillna(0).astype(int)
+    t["out_of_view_near"] = t.fw_id.map(r.apply(lambda v: int((v == 1).sum()))).fillna(0).astype(int)
+    t["out_of_view_share"] = t.out_of_view_near / t.runs_near_known * 100
     return t
 
 
